@@ -1,0 +1,14 @@
+# 路径配置
+dataset_dir: "data_clean"
+model_name: "bert"
+
+# 训练超参数
+batch_size: 128
+learning_rate: 5.0e-5
+num_epochs: 3
+pad_size: 32
+require_improvement: 1000
+
+# 模型结构配置
+bert_path: "bert-base-chinese"
+hidden_size: 768
